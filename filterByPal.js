@@ -31,7 +31,7 @@ Array.prototype.filterByPal = function(callback){
 
     return newArr
 }
-real js filter
+real js filter mera bhi almost same hai 
 
 
 */ 
